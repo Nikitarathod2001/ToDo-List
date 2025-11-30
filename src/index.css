@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: #f2f4f7;
+}
+
+.app-container {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.add-form {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+.input-box {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1.6px solid #d0d7de;
+  transition: 0.2s;
+}
+
+.input-box:focus {
+  outline: none;
+}
+
+.add-btn {
+  background: #4f46e5;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-item {
+  background: #ffffff;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+  transition: 0.2s ease;
+  border-left: 5px solid #4f46e5;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.task-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.completed-task {
+  text-decoration: line-through;
+  color: #7b7b7b;
+}
+
+.edit-input {
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: 1.6px solid #cbd5e1;
+  font-size: 15px;
+  outline: none;
+}
+
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 7px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+}
+.edit-btn:hover {
+  background: #d97706;
+}
+
+.status-btn.pending {
+  background: #6b7280;
+  color: white;
+}
+.status-btn.completed {
+  background: #22c55e;
+  color: white;
+}
+.status-btn:hover {
+  opacity: 0.9;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+@media (max-width: 768px) {
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .btn-group {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .btn {
+    flex: 1;
+    text-align: center;
+  }
+}
